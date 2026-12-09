@@ -9,6 +9,7 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ### Changed
 
+- The project is now under the MIT license or the Apache License 2.0, at your option (it was Apache-2.0 only), like the Kolo libraries: see LICENSE and LICENSE-MIT.
 - The README and the docs no longer say the example is private, has no release or needs the Kolo workspace: it builds against the released libraries and the files are on the release.
 
 ## [0.1.0] - 2026-11-24

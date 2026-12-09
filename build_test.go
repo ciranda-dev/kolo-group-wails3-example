@@ -237,7 +237,7 @@ func TestVersionIsInjectedByEveryBuild(t *testing.T) {
 
 func TestInstallerMetadata(t *testing.T) {
 	nfpm := readRepo(t, "build/linux/nfpm/nfpm.yaml")
-	for _, want := range []string{`maintainer: "Ciranda <hello@ciranda.dev>"`, `homepage: "https://kolo.ciranda.dev"`, `license: "Apache-2.0"`} {
+	for _, want := range []string{`maintainer: "Ciranda <hello@ciranda.dev>"`, `homepage: "https://kolo.ciranda.dev"`, `license: "MIT OR Apache-2.0"`} {
 		if !strings.Contains(nfpm, want) {
 			t.Errorf("nfpm.yaml lacks %s", want)
 		}

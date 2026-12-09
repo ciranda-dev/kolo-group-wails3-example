@@ -6,7 +6,7 @@
 
 <p align="center"><a href="docs/how-it-works.md">Docs</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
-<p align="center"><a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-experimental-red" alt="status: experimental"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="license: Apache-2.0"></a> <a href="go.mod"><img src="https://img.shields.io/badge/go-1.26%2B-00ADD8" alt="go: 1.26+"></a> <a href="go.mod"><img src="https://img.shields.io/badge/wails-3-DF0000" alt="wails: 3"></a> <a href="#platforms"><img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey" alt="platforms: macOS | Windows | Linux"></a></p>
+<p align="center"><a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-experimental-red" alt="status: experimental"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue" alt="license: MIT OR Apache-2.0"></a> <a href="go.mod"><img src="https://img.shields.io/badge/go-1.26%2B-00ADD8" alt="go: 1.26+"></a> <a href="go.mod"><img src="https://img.shields.io/badge/wails-3-DF0000" alt="wails: 3"></a> <a href="#platforms"><img src="https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey" alt="platforms: macOS | Windows | Linux"></a></p>
 
 This example is experimental. It builds against the released libraries, `kolo-mls` and `kolo-gossip` v0.1.0 among them, so use `GOWORK=off` when this folder sits inside a Go workspace.
 
@@ -103,4 +103,4 @@ docs/                      how it works, security, limits, build and test
 ## Learn more
 
 - [How it works](docs/how-it-works.md), [security](docs/security.md), [limits](docs/limits.md), [build and test](docs/build-and-test.md) (the 30,000-member tests run with `task test-30k`)
-- [Changelog](CHANGELOG.md), [security policy](SECURITY.md), license: [Apache-2.0](LICENSE)
+- [Changelog](CHANGELOG.md), [security policy](SECURITY.md), license: [Apache-2.0](LICENSE) or [MIT](LICENSE-MIT), at your option

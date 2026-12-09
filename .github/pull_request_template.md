@@ -29,4 +29,4 @@ Related issue: Fixes #
 - [ ] Docs and CHANGELOG `[Unreleased]` are updated
 - [ ] No new dependency without a prior issue
 - [ ] Commit messages follow Conventional Commits
-- [ ] The change is under the repository's license (Apache-2.0)
+- [ ] The change is under the repository's license (MIT OR Apache-2.0)
